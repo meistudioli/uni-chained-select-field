@@ -497,8 +497,11 @@ export class UniChainedSelectField extends HTMLElement {
 
     switch (attrName) {
       case 'tree': {
+        this.#data.values = [];
         this.#data.store = new CascaderStore(this.tree);
         this.#resetOptionList();
+
+        this.querySelector('[slot="select"] select').value = '';
         break;
       }
     }
