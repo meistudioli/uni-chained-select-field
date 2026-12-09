@@ -500,8 +500,6 @@ export class UniChainedSelectField extends HTMLElement {
         this.#data.values = [];
         this.#data.store = new CascaderStore(this.tree);
         this.#resetOptionList();
-
-        this.querySelector('[slot="select"] select').value = '';
         break;
       }
     }
